@@ -16,7 +16,6 @@ jobs:
     uses: uutils/uutils-tracking/.github/workflows/gnu-tracking.yml@main
     with:
       repo: uutils/diffutils
-      branch: main
       summary-file: diffutils-gnu-result.json
       full-result-artifact: diffutils-gnu-full-result
       full-result-file: test-results.json
